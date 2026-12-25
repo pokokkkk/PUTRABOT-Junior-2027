@@ -10,4 +10,8 @@
 
 ## Execution Screenshot
 
-![C++ ROS2 Node Execution](C++_ROS2_Node_Execution.png.png)
+![C++ ROS2 Node Execution](C++_ROS2_Node_Execution.png)
+
+## Verification Screenshot
+
+![C++ ROS2 Node Verification](C++_ROS2_Node_Verification.png)
