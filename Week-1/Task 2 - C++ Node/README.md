@@ -10,4 +10,4 @@
 
 ## Execution Screenshot
 
-![C++ ROS 2 Node Execution](C++_ROS2_Node_Execution.png.png)
+![C++ ROS2 Node Execution](C++_ROS2_Node_Execution.png.png)
