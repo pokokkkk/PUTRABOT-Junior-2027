@@ -18,4 +18,7 @@
 - Verified the node using ROS 2 commands.
 
 ### 5. C++ Node
-- Pending.
+- Created a C++ ROS 2 Node.
+- Successfully built the package using colcon.
+- Successfully executed my_first_cpp_node.
+- Verified the node with the output: Hello PUTRABOT from C++!
